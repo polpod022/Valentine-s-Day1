@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Valentine 💖</title>
+    <style>
+        body {
+            background: #ffe6f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: Arial;
+            margin: 0;
+        }
+
+        .page {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        #page2 {
+            display: none;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 10px;
+            background: #ff4d88;
+            color: white;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="page" id="page1">
+        <h1 class="texe2">💖 Happy Valentine 💖</h1>
+        <button class="texe" onclick="nextPage()">กดตรงนี้สิคะ</button>
+    </div>
+
+    <div class="page" id="page2">
+        <h1 class="texe2">😊 ขอบคุณที่ได้เจอกันนะ 😊</h1>
+        <button class="texe" onclick="goPage3()">อย่าดูต่อไหมเด็กน้อย</button>
+    </div>
+
+    <div class="page" id="page3">
+        <h1 class="texe2">😢พี่ไม่มีอะไรให้หนูเลย ขอโทษนะ😢</h1>
+        <h2 class="texe2">💕แต่พี่ทำให้ได้แค่นี้แหละ 💕</h2>
+        <button class="texe" onclick="page4()">พร้อมดูอ้ายังงง</button>
+    </div>
+
+<div class="page" id="page4">
+    <h1>💘 สำหรับเธอ</h1>
+
+    <!-- กดรูปเพื่อเปิดดูรูปใหญ่ -->
+    <a href="pldobafvatdbxrempf1b.jpg" target="_blank">
+        <img src="pldobafvatdbxrempf1b.jpg" width="250" class="img">
+    </a>
+
+    <br><br>
+
+    <!-- ปุ่มดาวน์โหลด -->
+    <a href="pldobafvatdbxrempf1b.jpg" download>
+        <button class="texe">💕ดาวน์โหลดรูป 💕</button>
+    </a>
+
+    <br><br>
+    <button  class="button" onclick="backHome()">กลับหน้าแรก</button>
+</div>
+
+    <style>
+        #page2,
+        #page3,
+        #page4 {
+            display: none;
+        }
+        .texe3{
+            text-align: center;
+            font-size: 30px;
+            color: #ff4482;
+
+        }
+
+        .texe2 {
+            text-align: center;
+            font-size: 40px;
+            color: #ff4482;
+
+
+        }
+
+        
+        .texe {
+            text-align: center;
+            font-size: 20px;
+            color: #ffffff;
+            animation: bounce 2.5s infinite;
+        }
+
+
+        @keyframes bounce {
+            0% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.1);
+            }
+
+            100% {
+                transform: scale(1);
+            }
+        }
+
+        .img {
+            box-shadow: 0 10px 30px rgba(0, 0, 0, );
+            border-radius: 10px;
+            width: 250px;
+
+        }
+        .button{
+
+            font-size: 18px;
+        }
+    </style>
+
+    <script>
+        function nextPage() {
+            document.getElementById("page1").style.display = "none";
+            document.getElementById("page2").style.display = "block";
+        }
+
+        function goPage3() {
+            document.getElementById("page2").style.display = "none";
+            document.getElementById("page3").style.display = "block";
+        }
+
+        function page4() {
+            document.getElementById("page3").style.display = "none";
+            document.getElementById("page4").style.display = "block";
+        }
+
+        function backHome() {
+            document.getElementById("page4").style.display = "none";
+            document.getElementById("page1").style.display = "block";
+        }
+    </script>
+
+</body>
+
+
+
+</html>
